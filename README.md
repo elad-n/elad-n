@@ -37,3 +37,7 @@ export const Elad = () => (
 - **Product engineering:** thinking about the user and the problem first, then building it, mostly in React and TypeScript, with Node.js and Express when the feature needs a backend
 - **Design systems:** the shared foundation that keeps a growing product consistent and fast to build on
 - **AI-assisted development:** using AI to automate the repetitive work and ship faster
+
+### 📫 Say hi
+
+Building something interesting? Let's talk: **[eladnoti@gmail.com](mailto:eladnoti@gmail.com)**
